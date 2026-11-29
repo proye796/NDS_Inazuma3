@@ -1,6 +1,6 @@
-# 이나즈마 일레븐 3 세계로의 도전!! NDS 한국어 패치 v1.0.7.1
+# 이나즈마 일레븐 3 세계로의 도전!! NDS 한국어 패치 v1.0.7.3
 
-배포일: 2026-11-28\
+배포일: 2026-11-29\
 대상: 일본판 세 판 — 디 오우거 BOEJ, 스파크 BE8J, 봄버 BEZJ, 모두 revision 0
 
 배포 ZIP에는 원본 ROM이나 패치 완료 ROM이 포함되지 않습니다. 정품에서 추출한 아래 해시와 일치하는 일본판 NDS ROM이 필요합니다. 판마다 패치가 따로 있으니 가지고 있는 판의 파일을 쓰세요.
@@ -23,26 +23,26 @@
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| InazumaEleven3-Ogre-KO-v1.0.7.1.nds | 536,870,912 | 9245ad2bcd4903388161ac192254f14bf80cbb6a8113d16834e191cdbe7be185 |
-| InazumaEleven3-Spark-KO-v1.0.7.1.nds | 536,870,912 | 770cedfdc2dc2f0f9cbb80c122fb765d6ee5bcefffad4fdf144e10fad430c23c |
-| InazumaEleven3-Bomber-KO-v1.0.7.1.nds | 536,870,912 | 0538a0f3519b340dc009511920d43a730b7e09fd6fb6f944d77b6fa08f2d9b60 |
+| InazumaEleven3-Ogre-KO-v1.0.7.3.nds | 536,870,912 | c2b7ace3fa9fb89cbbc24bd0c6dd4de34102dc5c9e5eb3100d9a0769128a8b14 |
+| InazumaEleven3-Spark-KO-v1.0.7.3.nds | 536,870,912 | c1c31ca975c3f2637330289a1225c290a985a9472db4bf11a194ff412de980e0 |
+| InazumaEleven3-Bomber-KO-v1.0.7.3.nds | 536,870,912 | ca996366861a461cf5858c4c1bc53a4a09cc862c2cfc4cac3156cfc672365dde |
 
 결과 SHA-1:
 
-- InazumaEleven3-Ogre-KO-v1.0.7.1.nds: `dc365b73cf8dcb10c71efd8366c00951e576b420`
-- InazumaEleven3-Spark-KO-v1.0.7.1.nds: `006eb65c381584f32130edaa90c7cd3aac22ed6e`
-- InazumaEleven3-Bomber-KO-v1.0.7.1.nds: `d9e74c993897e57b375c75af71e57f98a1814ed9`
+- InazumaEleven3-Ogre-KO-v1.0.7.3.nds: `12a7b0b94c0e8bd45ad9c786e8ad8d3d625ffc75`
+- InazumaEleven3-Spark-KO-v1.0.7.3.nds: `78baa90c54315703fe006a92474188fd4d6b34bf`
+- InazumaEleven3-Bomber-KO-v1.0.7.3.nds: `412f63dc966836023647b67e46ad948c01c81aa1`
 
 ## 배포 파일
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| InazumaEleven3-Ogre-KO-v1.0.7.1.zip | 8,825,826 | 1abaa1f97b0bc6f9af956de04d7396265cf4cd61db6065099c9b7a20ff69564b |
-| InazumaEleven3-Spark-KO-v1.0.7.1.zip | 7,606,763 | ca41da73d98250852afacf05e5dc7273c55d8e1ac77b0b6dc5966dd2d5056bf9 |
-| InazumaEleven3-Bomber-KO-v1.0.7.1.zip | 7,546,942 | 6f48838b07ff2de9ad24fe9badace461169d4e6a179e6b1075b32cbd2f042705 |
-| InazumaEleven3-Ogre-KO-v1.0.7.1.bps | 10,143,441 | ed02b3721400d8c52e7cdc33bba6136bf269f2f4e20c956691d849a9ef749dde |
-| InazumaEleven3-Spark-KO-v1.0.7.1.bps | 8,816,363 | f87e47c479b519beb9fa5055abfe5a16147b339a59638ee69c435f635c4a0fa0 |
-| InazumaEleven3-Bomber-KO-v1.0.7.1.bps | 8,758,457 | 4e19dfd10283cf9a3e528f8a05d51975385197b0a320f0ee6a7231f0a89bf28a |
+| InazumaEleven3-Ogre-KO-v1.0.7.3.zip | 8,827,204 | 3d4380c3b56fefe8c209f6ccc90a9f4515f682785fee01dc5b95b07f0e1da080 |
+| InazumaEleven3-Spark-KO-v1.0.7.3.zip | 7,607,739 | 9b3c57077a2cbdbdc9d5aede6f66aa3e159ad8c77471ac79454e9291e83e2901 |
+| InazumaEleven3-Bomber-KO-v1.0.7.3.zip | 7,547,976 | d4813269e0507ad5bb0e2e7f830152cc0d7c3f85d2e20de226746c14567c1c52 |
+| InazumaEleven3-Ogre-KO-v1.0.7.3.bps | 10,143,841 | 11ff26bccdcaabc868912d68545e5ac856a18617333be49eee4e7dbeb7da49e2 |
+| InazumaEleven3-Spark-KO-v1.0.7.3.bps | 8,816,488 | f5b4a3084a532177690c9428c82a3216fefb3c0746f3160a38f575a1039bfe6a |
+| InazumaEleven3-Bomber-KO-v1.0.7.3.bps | 8,758,590 | d6f2d53ef8eaa81552cdd9c6eb8d5f90bf2490728ee67a8e95e4a9ca08e50b28 |
 | 휴대폰_연동_순서.html | 19,190 | 4f24470719f22d96784149210e95f6df35325b71128e04f289924a21d977da1c |
 
 ZIP에는 BPS 패치, 적용 스크립트(apply_patch.py, bps.py), 설명서(README.txt), 오프라인 순서 조회기(휴대폰_연동_순서.html), manifest.json, 사용한 글꼴 6종의 라이선스가 들어 있습니다. 내려받은 파일은 SHA256SUMS.txt로 확인할 수 있습니다.
