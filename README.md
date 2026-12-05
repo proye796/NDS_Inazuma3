@@ -23,26 +23,26 @@
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| InazumaEleven3-Ogre-KO-v1.0.8.2.nds | 536,870,912 | b3b4b1f2b0e57b2f246f994c104da2555a8d71b1119cf3a018f10a8d797c37c3 |
-| InazumaEleven3-Spark-KO-v1.0.8.2.nds | 536,870,912 | 6ee01353f9618ea2f324fb17d277b9c40cb92f4829db6feb7cdfffeea30e82bc |
-| InazumaEleven3-Bomber-KO-v1.0.8.2.nds | 536,870,912 | 3939b385f8c1dc21815952ce44907677b7d7531f2924fb32957948a1722cfbe7 |
+| InazumaEleven3-Ogre-KO-v1.0.8.2.nds | 536,870,912 | 015aef35ce0a2ab3af5869bd6a55cd32b843cf0326943168fd285a6dfc7448e3 |
+| InazumaEleven3-Spark-KO-v1.0.8.2.nds | 536,870,912 | b078ab3b8febac44121590d75614f2cbd16732309a2b0ade89acf21c6371a518 |
+| InazumaEleven3-Bomber-KO-v1.0.8.2.nds | 536,870,912 | 0dca9a67d874ea69f362b67f10aaa4d978fb659aa939a445bdcd3fdb380b8bba |
 
 결과 SHA-1:
 
-- InazumaEleven3-Ogre-KO-v1.0.8.2.nds: `05dff1fcf376973fa96603da9693931dc561e7ac`
-- InazumaEleven3-Spark-KO-v1.0.8.2.nds: `24cbe5037ec03c4b81eb38831ed067cad80601e8`
-- InazumaEleven3-Bomber-KO-v1.0.8.2.nds: `58bf85a50c24a8984441f12279f695fd336aaa26`
+- InazumaEleven3-Ogre-KO-v1.0.8.2.nds: `bf3ecedf5237454303960b2d3646397d5bbe7f6c`
+- InazumaEleven3-Spark-KO-v1.0.8.2.nds: `548fc7a09db224b42ab254d5066a249949b28845`
+- InazumaEleven3-Bomber-KO-v1.0.8.2.nds: `d0d631b82ab6582d68af958c6b5988d298a668fc`
 
 ## 배포 파일
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| InazumaEleven3-Ogre-KO-v1.0.8.2.zip | 8,828,755 | eb92bf6d6cc79f27a6e5d347df4b9812b58325f1034ef7a1f969dfa489c011c9 |
-| InazumaEleven3-Spark-KO-v1.0.8.2.zip | 7,610,083 | 4966a683407e43b78909b81769eb450952f64c0ea2b0bed6102fe94e22b10408 |
-| InazumaEleven3-Bomber-KO-v1.0.8.2.zip | 7,549,454 | a5486ca7e52de072762f845b6aae7a7f91c2b335b45fae95b134b6ef93195a27 |
-| InazumaEleven3-Ogre-KO-v1.0.8.2.bps | 10,142,415 | f46d847b8c1d208b3bc58f1abc78d57a7ca99b27f0534a7ba31c9b52e4d613d2 |
-| InazumaEleven3-Spark-KO-v1.0.8.2.bps | 8,815,116 | b1c8ed8627633b7c311f2d611f400ffa51ee206f94ed36ec752cc1181a6279d4 |
-| InazumaEleven3-Bomber-KO-v1.0.8.2.bps | 8,761,029 | dfa5f119eb441b3742f9ba4c652a6bee59dccd9e61d9f3e98899bc38391a5165 |
+| InazumaEleven3-Ogre-KO-v1.0.8.2.zip | 8,829,058 | 879cb518b6df8b0032a750f64dfa57425028ced9dc3f46ea15f01bb0993d1cad |
+| InazumaEleven3-Spark-KO-v1.0.8.2.zip | 7,610,402 | dcef00b71d4d916d01c5431a2d128f4fd7c104523bfb796824dd7a8925e66291 |
+| InazumaEleven3-Bomber-KO-v1.0.8.2.zip | 7,549,760 | 6a17682e8968fba7ce470f646563806762053e5d7cbf0a4e59a4d5c7a62dfa63 |
+| InazumaEleven3-Ogre-KO-v1.0.8.2.bps | 10,142,416 | 3a8fafc3a3111a473d74b2af1f73c96f6376812070808fac808befd93a2d1a54 |
+| InazumaEleven3-Spark-KO-v1.0.8.2.bps | 8,815,118 | d1de6f03e7a504a8eafe07faeaf3b9d2a2f58427ee929290e608fb5c2b9325b2 |
+| InazumaEleven3-Bomber-KO-v1.0.8.2.bps | 8,761,031 | 11f9bd0a7b68d84ac54428ca1070e5c23507cfdf518e4b418dc2dd08a14b3ff9 |
 | 휴대폰_연동_순서.html | 19,187 | 8323897ec4a805b111f02da7b3d2d520491c9d00e54cd75c5c5dfbbd1315270b |
 
 ZIP에는 BPS 패치, 적용 스크립트(apply_patch.py, bps.py), 설명서(README.txt), 오프라인 순서 조회기(휴대폰_연동_순서.html), manifest.json, 사용한 글꼴 6종의 라이선스가 들어 있습니다. 내려받은 파일은 SHA256SUMS.txt로 확인할 수 있습니다.
